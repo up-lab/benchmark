@@ -1,0 +1,15 @@
+{
+  "repo": "up-lab/benchmark",
+  "runId": 49597419929,
+  "attempt": 1,
+  "headSha": "dacab9fef502a85feb09d56d96bc331f2eca3d13",
+  "jobs": [
+    {
+      "jobId": 152731305977,
+      "name": "run ubicloud-hosted-4vcpu node-typescript 1",
+      "route": "ubicloud-hosted-4vcpu",
+      "archived": false,
+      "reason": "route-not-enabled"
+    }
+  ]
+}
